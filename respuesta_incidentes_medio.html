@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Respuesta a Incidentes - Nivel: Medio | Guía de Ciberseguridad</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- Encabezado institucional -->
+    <header class="encabezado-institucional">
+
+        <a href="portada.html" class="logo-enlace">
+            <img src="recursos/imgs/logo-uv.png"
+                 alt="Universidad Veracruzana"
+                 class="logo logo-uv">
+        </a>
+
+        <a href="portada.html" class="logo-enlace">
+            <img src="recursos/imgs/logo-licic.png"
+                 alt="Licenciatura en Ingeniería en Ciberseguridad e Infraestructura de Cómputo"
+                 class="logo logo-licic">
+        </a>
+
+    </header>
+
+    <!-- Estructura principal -->
+    <div class="estructura-pagina">
+
+        <!-- Menú lateral -->
+        <aside class="menu-lateral">
+
+            <button class="menu-toggle"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="menu-enlaces">
+                Menú
+            </button>
+
+            <nav id="menu-enlaces" class="menu-enlaces">
+                <ul>
+                    <li><a href="portada.html">Portada</a></li>
+                    <li><a href="proposito.html">Propósito</a></li>
+                    <li><a href="como_leer_guia.html">¿Cómo leer la guía?</a></li>
+                    <li><a href="nomenclatura_simbolos.html">Nomenclatura de símbolos</a></li>
+
+                    <li>
+                        <details class="menu-desplegable">
+                            <summary>Temas de aprendizaje</summary>
+			    <ul>
+              			<li><a href="respuesta_incidentes.html" aria-current="page">Respuesta a Incidentes | Básico</a></li>
+            		    </ul>
+             		    <ul>
+              			<li><a href="respuesta_incidentes_medio.html" aria-current="page">Respuesta a Incidentes | Medio</a></li>
+                            </ul>
+                            <ul>
+              			<li><a href="respuesta_incidentes_medio_practica.html" aria-current="page">Respuesta a Incidentes | Medio-Práctica</a></li>
+            		    </ul>
+				
+                        </details>
+                    </li>
+
+                    <li><a href="referencias.html">Referencias</a></li>
+                </ul>
+            </nav>
+
+        </aside>
+
+        <!-- Contenido principal -->
+        <main class="contenido-principal">
+
+            <article class="tarjeta">
+
+                <h1>Respuesta a Incidentes – Nivel Medio</h1>
+
+                <!-- Objetivo -->
+                <section class="bloque-contenido">
+
+                    <h2>Objetivo</h2>
+
+                    <p>
+                        <strong>Comprender</strong> las acciones que se ejecutan en cada etapa
+                        de la respuesta a incidentes a través de un caso hipotético guiado
+                        para interpretar la lógica y secuencia operativa.
+                    </p>
+
+                </section>
+
+                <!-- Descripción -->
+                <section class="bloque-contenido">
+
+                    <h2>Descripción</h2>
+
+                    <p>
+                        En esta actividad verás en práctica la teoría mediante un caso
+                        hipotético guiado paso a paso. Irás avanzando por las etapas del
+                        proceso de respuesta a incidentes viendo cómo se comporta una
+                        situación de seguridad y explicando qué conviene hacer en cada
+                        momento para entender bien la lógica del flujo.
+                    </p>
+
+                </section>
+
+                <!-- Escenario -->
+                <section class="bloque-contenido">
+
+                    <h2>Escenario: Acceso no autorizado a la plataforma de Nexus Soluciones Logísticas</h2>
+
+                    <p>
+                        Nexus Soluciones Logísticas utiliza una plataforma web para
+                        gestionar información, documentos administrativos y datos de
+                        sus estudiantes. Esta plataforma se encuentra disponible para
+                        el personal y los administrativos.
+                    </p>
+
+                    <p>
+                        Un día, el equipo de TI recibe una notificación sobre actividad
+                        inusual en uno de los servidores que alojan la plataforma.
+                        Posteriormente, se detectan accesos desde ubicaciones desconocidas
+                        y modificaciones no autorizadas en algunos archivos.
+                    </p>
+
+                    <p>
+                        Ante esta situación, se debe analizar lo ocurrido y tomar las
+                        medidas necesarias para atender el incidente, evitar que se
+                        extienda y restablecer los servicios afectados.
+                    </p>
+
+                    <p>
+                        El estudiante formará parte del equipo de respuesta a incidentes
+                        y deberá acompañar la atención del caso a través de las seis etapas.
+                    </p>
+
+                </section>
+
+                <!-- Etapa 1 -->
+                <section class="bloque-contenido">
+
+                    <h2>Etapa 1: Preparación</h2>
+
+                    <h3>Situación</h3>
+
+                    <p>
+                        Antes de que se presente el incidente, el departamento de TI
+                        realiza una revisión de sus procedimientos de seguridad para
+                        comprobar que cuenta con los recursos necesarios para atender
+                        posibles amenazas.
+                    </p>
+
+                    <p>Durante esta revisión, el equipo encuentra lo siguiente:</p>
+
+                    <ul>
+                        <li>
+                            Existe un procedimiento documentado para atender incidentes
+                            de ciberseguridad, aunque no se ha actualizado recientemente.
+                        </li>
+                        <li>
+                            El administrador de la infraestructura es responsable de
+                            coordinar las acciones técnicas.
+                        </li>
+                        <li>
+                            Se cuenta con herramientas de monitoreo que registran los
+                            accesos a los servidores.
+                        </li>
+                        <li>
+                            La universidad realiza copias de seguridad periódicas de la
+                            plataforma académica.
+                        </li>
+                        <li>
+                            El personal administrativo no ha recibido capacitación
+                            reciente sobre cómo identificar y reportar correos sospechosos.
+                        </li>
+                    </ul>
+
+                    <h3>Análisis de la situación</h3>
+
+                    <p>
+                        El equipo considera que existen recursos que pueden facilitar
+                        la atención de un incidente, pero también identifica aspectos
+                        que necesitan mejorarse, como la capacitación del personal y
+                        la actualización de los procedimientos.
+                    </p>
+
+                    <h3>Pregunta para el estudiante</h3>
+
+                    <p>
+                        Al revisar las condiciones de seguridad de la empresa, ¿qué
+                        acciones deberían priorizarse para mejorar su preparación ante
+                        un posible incidente?
+                    </p>
+
+                    <p>
+                        a) Actualizar los procedimientos de respuesta, establecer
+                        responsabilidades y capacitar al personal.
+                    </p>
+
+                    <p>
+                        b) Esperar a que ocurra un incidente para determinar qué
+                        herramientas necesita la organización.
+                    </p>
+
+                    <p>
+                        c) Concentrarse únicamente en realizar copias de seguridad
+                        de la plataforma.
+                    </p>
+
+                    <p>
+                        d) Deshabilitar temporalmente todos los accesos a la plataforma.
+                    </p>
+
+                </section>
+
+                <!-- Etapa 2 -->
+                <section class="bloque-contenido">
+
+                    <h2>Etapa 2: Identificación</h2>
+
+                    <h3>Situación</h3>
+
+                    <p>
+                        Como parte de la revisión de su infraestructura, el equipo de TI
+                        consulta el inventario de activos tecnológicos para conocer qué
+                        recursos son fundamentales para el funcionamiento de la
+                        plataforma académica.
+                    </p>
+
+                    <p>
+                        Durante esta revisión identifica los siguientes componentes:
+                    </p>
+
+                    <div class="tabla-responsiva">
+                        <table class="tabla-rubrica">
+
+                            <thead>
+                                <tr>
+                                    <th>Activo</th>
+                                    <th>Función</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>Servidor web</td>
+                                    <td>Aloja la plataforma de la empresa.</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Servidor de base de datos</td>
+                                    <td>Almacena la información de la empresa.</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Cuentas administrativas</td>
+                                    <td>Permiten gestionar la infraestructura y los servicios.</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Servidor de respaldos</td>
+                                    <td>Almacena copias de seguridad de la información.</td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+                    </div>
+
+                    <p>
+                        Al analizar estos recursos, el equipo determina que una
+                        afectación al servidor web o a la base de datos podría
+                        interrumpir los servicios y comprometer información empresarial.
+                    </p>
+
+                    <p>
+                        También identifica que las cuentas administrativas tienen
+                        privilegios elevados y, por tanto, representan un recurso
+                        importante que debe protegerse.
+                    </p>
+
+                    <h3>Hallazgo</h3>
+
+                    <p>
+                        La universidad reconoce que la plataforma académica y su base
+                        de datos son activos críticos para sus operaciones. Además,
+                        establece que las cuentas administrativas requieren especial
+                        atención debido a los privilegios que poseen.
+                    </p>
+
+                    <h3>Pregunta para el estudiante</h3>
+
+                    <p>
+                        ¿Por qué es importante que el equipo de TI identifique y
+                        clasifique los activos tecnológicos de la empresa?
+                    </p>
+
+                    <p>
+                        a) Porque permite eliminar los registros de actividad de los servidores.
+                    </p>
+
+                    <p>
+                        b) Porque permite determinar qué usuarios deben recuperar sus
+                        contraseñas después de un incidente.
+                    </p>
+
+                    <p>
+                        c) Porque permite conocer qué recursos son importantes para la
+                        organización y evaluar los riesgos que podrían afectarlos.
+                    </p>
+
+                    <p>
+                        d) Porque permite restaurar automáticamente los servicios que
+                        presenten fallas.
+                    </p>
+
+                </section>
+
+                <!-- Etapa 3 -->
+                <section class="bloque-contenido">
+
+                    <h2>Etapa 3: Protección</h2>
+
+                    <h3>Situación</h3>
+
+                    <p>
+                        Después de identificar los activos críticos, el equipo revisa
+                        las medidas de seguridad implementadas para proteger la
+                        plataforma empresarial.
+                    </p>
+
+                    <p>Durante esta revisión encuentra que:</p>
+
+                    <ul>
+                        <li>
+                            El acceso a los servidores está restringido a determinadas
+                            cuentas administrativas.
+                        </li>
+                        <li>
+                            La base de datos no está expuesta directamente a Internet.
+                        </li>
+                        <li>
+                            Se utilizan contraseñas para autenticar a los administradores.
+                        </li>
+                        <li>
+                            Los servidores reciben mantenimiento y actualizaciones
+                            de seguridad.
+                        </li>
+                        <li>
+                            Se realizan copias de seguridad de la información.
+                        </li>
+                    </ul>
+
+                    <p>
+                        Sin embargo, el equipo detecta que algunas cuentas administrativas
+                        todavía no cuentan con autenticación multifactor y que existen
+                        usuarios con permisos que necesitan revisarse.
+                    </p>
+
+                    <h3>Hallazgo</h3>
+
+                    <p>
+                        Aunque la universidad cuenta con medidas de protección, existen
+                        oportunidades de mejora en la administración de identidades y
+                        el control de acceso.
+                    </p>
+
+                    <p>
+                        El equipo determina que debe revisar los privilegios asignados
+                        y fortalecer los mecanismos de autenticación para reducir el
+                        riesgo de accesos no autorizados.
+                    </p>
+
+                    <h3>Pregunta para el estudiante</h3>
+
+                    <p>
+                        De acuerdo con los hallazgos, ¿qué acciones corresponden a la
+                        etapa de protección?
+                    </p>
+
+                    <p>
+                        a) Analizar los registros para determinar si una cuenta ya fue comprometida.
+                    </p>
+
+                    <p>
+                        b) Ejecutar procedimientos para restaurar los servidores afectados.
+                    </p>
+
+                    <p>
+                        c) Coordinar las comunicaciones con las autoridades después de
+                        confirmar un incidente.
+                    </p>
+
+                    <p>
+                        d) Revisar los permisos de las cuentas, fortalecer la autenticación
+                        y mantener los controles de seguridad.
+                    </p>
+
+                </section>
+
+                <!-- Etapa 4 -->
+                <section class="bloque-contenido">
+
+                    <h2>Etapa 4: Detección</h2>
+
+                    <h3>Situación</h3>
+
+                    <p>
+                        Dos semanas después de la revisión de seguridad, un lunes a las
+                        02:13 a. m., las herramientas de monitoreo registran un inicio
+                        de sesión exitoso en una cuenta administrativa de la plataforma
+                        empresarial.
+                    </p>
+
+                    <p>
+                        El equipo de TI recibe una alerta debido a que el acceso proviene
+                        de una dirección IP que no se encuentra entre las ubicaciones
+                        habituales de administración.
+                    </p>
+
+                    <p>Al revisar los registros, encuentran lo siguiente:</p>
+
+                    <h3>Registro de actividad</h3>
+
+                    <div class="tabla-responsiva">
+                        <table class="tabla-rubrica">
+
+                            <tbody>
+                                <tr>
+                                    <th>Fecha</th>
+                                    <td>14 de septiembre – 02:13 a. m.</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Usuario</th>
+                                    <td>admin_sistemas</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Evento</th>
+                                    <td>Inicio de sesión exitoso</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Origen</th>
+                                    <td>Dirección IP desconocida</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Equipo</th>
+                                    <td>Internal_server</td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+                    </div>
+
+                    <p>
+                        El administrador responsable confirma que no realizó ese acceso
+                        y que tampoco autorizó a otra persona para utilizar su cuenta.
+                    </p>
+
+                    <p>Al continuar la investigación, el equipo encuentra:</p>
+
+                    <ol>
+                        <li>
+                            Varios intentos fallidos de autenticación antes del acceso exitoso.
+                        </li>
+                        <li>
+                            Modificaciones recientes en archivos de configuración de la plataforma.
+                        </li>
+                        <li>
+                            Conexiones salientes del servidor hacia una dirección IP desconocida.
+                        </li>
+                    </ol>
+
+                    <p>
+                        Estos hallazgos generan sospechas de que una cuenta administrativa
+                        pudo haber sido comprometida.
+                    </p>
+
+                    <h3>Análisis de la situación</h3>
+
+                    <p>
+                        El equipo necesita determinar si realmente ocurrió un incidente,
+                        qué sistemas podrían estar involucrados y qué información técnica
+                        puede ayudar a comprender lo sucedido.
+                    </p>
+
+                    <h3>Pregunta para el estudiante</h3>
+
+                    <p>
+                        ¿Qué debería hacer el equipo de TI para investigar la actividad
+                        sospechosa?
+                    </p>
+
+                    <p>
+                        a) Eliminar inmediatamente todos los registros del servidor
+                        para evitar que se sigan generando alertas.
+                    </p>
+
+                    <p>
+                        b) Restaurar la plataforma sin realizar una investigación previa.
+                    </p>
+
+                    <p>
+                        c) Recopilar los registros de autenticación, identificar indicadores
+                        de compromiso y analizar las conexiones inusuales.
+                    </p>
+
+                    <p>
+                        d) Modificar las contraseñas de todos los usuarios sin analizar
+                        el incidente.
+                    </p>
+
+                    <h3>Nuevo hallazgo</h3>
+
+                    <p>
+                        Después de revisar los registros, el equipo confirma que la
+                        cuenta administrativa fue utilizada sin autorización. También
+                        encuentra evidencia de que el atacante intentó acceder a otros
+                        recursos de la infraestructura.
+                    </p>
+
+                    <p>
+                        El equipo de TI determina que existe un incidente de
+                        ciberseguridad y activa su procedimiento de respuesta.
+                    </p>
+
+                </section>
+
+                <!-- Etapa 5 -->
+                <section class="bloque-contenido">
+
+                    <h2>Etapa 5: Respuesta a incidentes</h2>
+
+                    <h3>Situación</h3>
+
+                    <p>
+                        Una vez confirmado el incidente, el equipo de TI comienza a
+                        analizar las evidencias recopiladas para comprender cómo ocurrió
+                        el acceso no autorizado y qué recursos pudieron verse afectados.
+                    </p>
+
+                    <p>Durante el análisis encuentra nuevos elementos:</p>
+
+                    <ul>
+                        <li>
+                            La cuenta administrativa comprometida tenía permisos para
+                            modificar archivos de la plataforma.
+                        </li>
+                        <li>
+                            Se identificaron modificaciones no autorizadas en archivos
+                            de configuración.
+                        </li>
+                        <li>
+                            Se encontraron conexiones sospechosas hacia un servidor externo.
+                        </li>
+                        <li>
+                            Los registros muestran intentos de acceso a otros sistemas
+                            de la red.
+                        </li>
+                        <li>
+                            No se ha determinado todavía si existió extracción de información.
+                        </li>
+                    </ul>
+
+                    <p>
+                        El equipo considera que el atacante podría mantener acceso a la
+                        infraestructura si no se toman medidas oportunas.
+                    </p>
+
+                    <h3>Acciones que realiza el equipo</h3>
+
+                    <ol>
+                        <li>
+                            <strong>Contención:</strong> se deshabilita temporalmente
+                            la cuenta comprometida y se revocan sus sesiones activas.
+                        </li>
+                        <li>
+                            <strong>Aislamiento:</strong> se restringe la comunicación
+                            del servidor afectado con otras partes de la red para evitar
+                            una posible propagación.
+                        </li>
+                        <li>
+                            <strong>Análisis:</strong> se preservan los registros y las
+                            evidencias para investigar las actividades realizadas por
+                            el atacante.
+                        </li>
+                        <li>
+                            <strong>Erradicación:</strong> después de analizar el servidor,
+                            se identifican y eliminan los elementos maliciosos encontrados.
+                        </li>
+                        <li>
+                            <strong>Comunicación:</strong> se informa a los responsables
+                            de la universidad sobre el incidente, las afectaciones
+                            identificadas y las acciones realizadas.
+                        </li>
+                    </ol>
+
+                    <h3>Pregunta para el estudiante</h3>
+
+                    <p>
+                        ¿Por qué es necesario contener el incidente antes de comenzar
+                        la recuperación de los servicios afectados?
+                    </p>
+
+                    <p>
+                        a) Porque permite eliminar la necesidad de recopilar evidencias.
+                    </p>
+
+                    <p>
+                        b) Porque permite limitar la actividad del atacante y reducir
+                        el impacto mientras se analiza y atiende la amenaza.
+                    </p>
+
+                    <p>
+                        c) Porque garantiza que todos los sistemas de la organización
+                        se encuentren libres de vulnerabilidades.
+                    </p>
+
+                    <p>
+                        d) Porque permite restablecer automáticamente todos los
+                        servicios afectados.
+                    </p>
+
+                    <h3>Nuevo hallazgo</h3>
+
+                    <p>
+                        Después de analizar la infraestructura, el equipo confirma que
+                        la amenaza ha sido contenida y que se eliminaron los elementos
+                        maliciosos identificados.
+                    </p>
+
+                    <p>
+                        Sin embargo, la plataforma continúa fuera de servicio porque
+                        algunos de sus archivos fueron modificados y necesitan ser
+                        restaurados.
+                    </p>
+
+                    <p>
+                        La empresa autoriza iniciar el proceso de recuperación.
+                    </p>
+
+                </section>
+
+                <!-- Etapa 6 -->
+                <section class="bloque-contenido">
+
+                    <h2>Etapa 6: Recuperación</h2>
+
+                    <h3>Situación</h3>
+
+                    <p>
+                        Una vez que el equipo confirma que el incidente fue contenido
+                        y que se eliminaron los elementos maliciosos identificados,
+                        comienza a trabajar en el restablecimiento de la plataforma.
+                    </p>
+
+                    <p>
+                        Durante la revisión de los sistemas afectados, encuentra que:
+                    </p>
+
+                    <ul>
+                        <li>
+                            Algunos archivos de configuración fueron modificados
+                            sin autorización.
+                        </li>
+                        <li>
+                            El servidor web presenta alteraciones que impiden el
+                            funcionamiento normal de la plataforma.
+                        </li>
+                        <li>
+                            La base de datos no presenta modificaciones identificadas
+                            durante la investigación.
+                        </li>
+                        <li>
+                            Existe una copia de seguridad anterior al incidente que
+                            puede utilizarse para restaurar los archivos afectados.
+                        </li>
+                    </ul>
+
+                    <p>
+                        El equipo determina que la mejor alternativa es recuperar los
+                        archivos desde una copia de seguridad confiable y verificar
+                        que los sistemas funcionen correctamente antes de volver a
+                        ponerlos en operación.
+                    </p>
+
+                    <h3>Acciones que realiza el equipo</h3>
+
+                    <ol>
+                        <li>
+                            <strong>Planificación de la recuperación:</strong> se
+                            determina qué componentes necesitan restaurarse y se
+                            establece el procedimiento para hacerlo.
+                        </li>
+                        <li>
+                            <strong>Restauración:</strong> se recuperan los archivos
+                            afectados utilizando una copia de seguridad confiable.
+                        </li>
+                        <li>
+                            <strong>Verificación:</strong> se comprueba que la plataforma
+                            funcione correctamente y que no existan indicios de actividad
+                            maliciosa.
+                        </li>
+                        <li>
+                            <strong>Restablecimiento:</strong> se habilitan nuevamente
+                            los servicios para los usuarios.
+                        </li>
+                        <li>
+                            <strong>Mejoras:</strong> se revisan las lecciones aprendidas
+                            y se actualizan los procedimientos de recuperación.
+                        </li>
+                    </ol>
+
+                    <h3>Pregunta para el estudiante</h3>
+
+                    <p>
+                        ¿Qué debe hacer el equipo antes de habilitar nuevamente la
+                        plataforma académica para los usuarios?
+                    </p>
+
+                    <p>
+                        a) Verificar que los sistemas restaurados funcionen correctamente
+                        y que no existan indicios de la amenaza.
+                    </p>
+
+                    <p>
+                        b) Habilitar inmediatamente todos los servicios sin realizar pruebas.
+                    </p>
+
+                    <p>
+                        c) Eliminar las copias de seguridad utilizadas durante el incidente.
+                    </p>
+
+                    <p>
+                        d) Ignorar los registros recopilados porque el incidente ya fue contenido.
+                    </p>
+
+                </section>
+
+                <!-- Resultado del caso -->
+                <section class="bloque-contenido">
+
+                    <h2>Resultado del caso</h2>
+
+                    <p>
+                        Después de realizar las verificaciones correspondientes, la
+                        empresa Nexus consigue restablecer su plataforma. Los usuarios
+                        y administrativos pueden acceder nuevamente a los servicios.
+                    </p>
+
+                    <p>
+                        El equipo de TI presenta un informe sobre lo ocurrido y establece
+                        mejoras en los controles de acceso, la autenticación de cuentas
+                        administrativas y los procedimientos de respuesta a incidentes.
+                    </p>
+
+                </section>
+
+                
+
+                <h2 class="titulo-con-icono">
+                <img src="recursos/imgs/icono-nota.png" alt="">
+                <p>
+                  	Nota: contesta las preguntas y subelas a la plataforma Eminus 4 en la actividad "Respuesta a Incidentes" | Nivel: Medio.
+                </p>
+        </h2>
+            </article>
+
+        </main>
+
+    </div>
+
+    <!-- Pie de página -->
+    <footer class="pie-pagina">
+
+        <p>
+            Universidad Veracruzana | Licenciatura en Ingeniería en
+            Ciberseguridad e Infraestructura de Cómputo
+        </p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Respuesta a Incidentes - Nivel: Medio-Práctica | Guía de Ciberseguridad</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- Encabezado institucional -->
+  <header class="encabezado-institucional">
+
+    <a href="portada.html" class="logo-enlace">
+      <img src="recursos/imgs/logo-uv.png"
+           alt="Universidad Veracruzana"
+           class="logo logo-uv">
+    </a>
+
+    <a href="portada.html" class="logo-enlace">
+      <img src="recursos/imgs/logo-licic.png"
+           alt="Licenciatura en Ingeniería en Ciberseguridad e Infraestructura de Cómputo"
+           class="logo logo-licic">
+    </a>
+
+  </header>
+
+  <!-- Estructura principal -->
+  <div class="estructura-pagina">
+
+    <!-- Menú lateral -->
+    <aside class="menu-lateral">
+
+      <button class="menu-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="menu-enlaces">
+        Menú
+      </button>
+
+       <nav id="menu-enlaces" class="menu-enlaces">
+        <ul>
+          <li><a href="portada.html">Portada</a></li>
+          <li><a href="proposito.html">Propósito</a></li>
+          <li><a href="como_leer_guia.html">¿Cómo leer la guía?</a></li>
+          <li><a href="nomenclatura_simbolos.html">Nomenclatura de símbolos</a></li>
+          <li>
+            <details class="menu-desplegable">
+            <summary>Temas de aprendizaje</summary>
+            <ul>
+              <li><a href="respuesta_incidentes.html" aria-current="page">Respuesta a Incidentes | Básico</a></li>
+            </ul>
+	    <ul>
+              <li><a href="respuesta_incidentes_medio.html" aria-current="page">Respuesta a Incidentes | Medio</a></li>
+            </ul>
+            <ul>
+              <li><a href="respuesta_incidentes_medio_practica.html" aria-current="page">Respuesta a Incidentes | Medio-Práctica</a></li>
+            </ul>
+          </details>
+          </li>
+          <li><a href="referencias.html">Referencias</a></li>
+        </ul>
+      </nav>
+
+    </aside>
+
+    <!-- Contenido principal -->
+    <main class="contenido-principal">
+
+      <article class="tarjeta">
+
+        <h1>Respuesta a Incidentes – Nivel Medio-Práctica</h1>
+
+        <!-- Objetivo -->
+        <section class="bloque-contenido">
+
+          <h2>Objetivo</h2>
+
+          <p>
+            <strong>Aplicar</strong> las fases del proceso de respuesta a incidentes
+            mediante la ejecución de las actividades que conlleva cada
+            una de estas en un entorno de laboratorio controlado con la
+            intención de proteger la información de una organización.
+          </p>
+
+        </section>
+
+        <!-- Descripción -->
+        <section class="bloque-contenido">
+
+          <h2>Descripción</h2>
+
+          <p>
+            En esta actividad resolverás un escenario práctico en el
+            servidor ficticio de una empresa ficticia llamada Nexus
+            Soluciones Logísticas que se usará para esta actividad.
+            Usando la máquina virtual que descargaste, vas a ejecutar
+            el proceso de respuesta a incidentes paso a paso: ubicarás
+            las acciones del atacante en el sistema, mitigarás el
+            impacto del ataque y aplicarás las correcciones necesarias
+            para recuperar las funcionalidades del servidor.
+          </p>
+
+        </section>
+
+        <!-- Práctica -->
+        <section class="bloque-contenido seccion-guia">
+
+          <h2 class="titulo-con-icono">
+            <img src="recursos/imgs/icono-practica.png" alt="">
+            Práctica
+          </h2>
+
+          <p>
+            Nexus Soluciones Logísticas, S.A. de C.V. es una empresa
+            dedicada al almacenamiento, control de inventario y
+            distribución dentro de la cadena de suministro a nivel
+            regional. Para optimizar sus procesos operativos y la
+            gestión documental interna, la organización opera un
+            servidor web que aloja el Sistema de Gestión Documental
+            Interno (SGDI), un portal utilizado por el personal
+            administrativo para la carga de facturas, manifiestos y
+            reportes operativos.
+          </p>
+
+          <p>
+            El pasado 23 de octubre de 2026, el Centro de Operaciones
+            de Seguridad (SOC) de la empresa detectó anomalías en el
+            tráfico de red del servidor que aloja el portal web. Se
+            identificaron salida de datos durante la madrugada y
+            conexiones persistentes hacia dominios externos no
+            autorizadas. Ante la sospecha de una intrusión en curso y
+            un posible compromiso de la información corporativa, el
+            departamento de TI procedió a notificar al departamento
+            de respuesta a incidentes para realizar el proceso adecuado.
+          </p>
+
+          <h3>Instrucciones</h3>
+
+          <p>
+            A continuación se anexa una imagen virtual del servidor
+            comprometido, donde el alumno debe ejecutar el proceso de
+            respuesta a incidentes que se mencionó en la sección teórica.
+          </p>
+
+        </section>
+
+        <!-- Recurso descargable -->
+        <section class="bloque-contenido">
+
+          <div class="recurso-descargable">
+
+            <h3 class="titulo-con-icono">
+              <img src="recursos/imgs/icono-descarga.png" alt="">
+              Recurso descargable
+            </h3>
+
+            <p>
+              Máquina virtual del servidor comprometido para realizar
+              la actividad práctica.
+            </p>
+
+            <p>
+              <strong>Archivo:</strong> IR-Nexus-Incidente.ova
+            </p>
+
+            <p>
+              <strong>Tamaño:</strong> 450 MB
+            </p>
+
+            <a href="recursos/downloads/IR-Nexus-Incidente.ova"
+               class="enlace-descarga"
+               download>
+              Descargar máquina virtual
+            </a>
+
+          </div>
+
+        </section>
+
+        <!-- Evaluación -->
+        <section class="bloque-contenido seccion-guia">
+
+          <h2 class="titulo-con-icono">
+            <img src="recursos/imgs/icono-evaluacion.png" alt="">
+            Evaluación
+          </h2>
+
+          <p>
+            La actividad será evaluada mediante los siguientes criterios,
+            considerando el rigor técnico y la correcta ejecución de las
+            actividades solicitadas.
+          </p>
+
+          <div class="tabla-responsiva">
+
+            <table class="tabla-rubrica">
+
+              <thead>
+                <tr>
+                  <th>Criterios</th>
+                  <th>Excelente<br>(10 pts.)</th>
+                  <th>Regular<br>(5 pts.)</th>
+                  <th>Insuficiente / No presentado<br>(0 pts.)</th>
+                  <th>Puntaje total</th>
+                </tr>
+              </thead>
+
+              <tbody>
+
+                <tr>
+                  <td>
+                    Identifica la dirección IP del atacante cuando se
+                    subió el archivo malicioso al servidor.
+                  </td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+
+                <tr>
+                  <td>
+                    Localiza el nombre del archivo malicioso.
+                  </td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+
+                <tr>
+                  <td>
+                    Identifica las acciones de reconocimiento local
+                    realizadas por el atacante.
+                  </td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+
+                <tr>
+                  <td>
+                    Identifica los cambios realizados en el sistema
+                    operativo.
+                  </td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+
+                <tr>
+                  <td>
+                    Localiza el contenido temporal con la información
+                    comprometida y exfiltrada.
+                  </td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+
+                <tr>
+                  <td>
+                    Identifica el método utilizado para exfiltrar
+                    información, así como el destino.
+                  </td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+
+                <tr>
+                  <td>
+                    Presenta una cronología coherente y secuencial que
+                    conecta todo el flujo del ataque.
+                  </td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+
+                <tr>
+                  <td>
+                    Presenta un plan de recuperación adecuado para la
+                    continuación del plan de negocios.
+                  </td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+
+                <tr>
+                  <td>
+                    Explica soluciones para corregir la vulnerabilidad
+                    aprovechada para realizar el ataque.
+                  </td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+
+                <tr>
+                  <td>
+                    Implementa las soluciones anteriores mostrando el
+                    funcionamiento de estas.
+                  </td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+
+              </tbody>
+
+            </table>
+
+          </div>
+
+        </section>
+
+        <!-- Nota -->
+        <!-- Nota sobre la entrega de evidencias -->
+        <h2 class="titulo-con-icono">
+                <img src="recursos/imgs/icono-nota.png" alt="">
+                <p>
+                  Nota: las evidencias serán subidas a la plataforma Eminus 4 en la actividad "Respuesta a Incidentes" | Práctica.
+                </p>
+        </h2>
+
+      </article>
+
+    </main>
+
+  </div>
+
+  <!-- Pie de página -->
+  <footer class="pie-pagina">
+    <p>
+      Universidad Veracruzana | Licenciatura en Ingeniería en
+      Ciberseguridad e Infraestructura de Cómputo
+    </p>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
